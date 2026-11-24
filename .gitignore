@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Secrets : ne jamais versionner
+.env
+*.key
+*.pem
+
+# Fichiers temporaires et rapports générés
+*.log
+sbom-*.json
